@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -114,7 +114,7 @@
             <div class="max-w-2xl mx-auto">
                 <div class="relative">
                     <svg class="w-4 h-4 text-neutral-500 absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                    <input type="text" id="searchInput" placeholder="Buscar por modelo, capacidad, color (15 Pro, 14 Pro, 13 Pro, 12 Pro)..." 
+                    <input type="text" id="searchInput" placeholder="Buscar por modelo, capacidad, color (14 Pro, 13 Pro)..." 
                            class="w-full pl-11 pr-4 py-2.5 rounded-full bg-[#f5f5f7] border border-neutral-300/80 text-sm text-[#1d1d1f] placeholder-neutral-500 focus:outline-none focus:bg-white focus:border-[#0071e3] focus:ring-2 focus:ring-[#0071e3]/20 transition-all">
                 </div>
             </div>
@@ -148,13 +148,16 @@
         <!-- Filtros por Disponibilidad / Biometría -->
         <div class="flex flex-wrap items-center justify-center gap-2 mb-8" id="filterPills">
             <button type="button" data-filter="Todos" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#1d1d1f] text-white shadow-sm transition-all">
-                Todos (5)
+                Todos (7)
             </button>
             <button type="button" data-filter="ConFaceID" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-neutral-200 text-[#1d1d1f] hover:bg-neutral-100 transition-all">
-                Con Face ID (3)
+                Con Face ID (4)
             </button>
             <button type="button" data-filter="SinFaceID" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-neutral-200 text-[#1d1d1f] hover:bg-neutral-100 transition-all">
-                Precio Especial · Sin Face ID (2)
+                Precio Especial · Sin Face ID (3)
+            </button>
+            <button type="button" data-filter="Vendidos" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-neutral-200 text-[#1d1d1f] hover:bg-neutral-100 transition-all">
+                Vendidos (9)
             </button>
         </div>
 
@@ -295,18 +298,20 @@
                                 <span class="text-xs sm:text-sm font-semibold">Verification Report • Muestra Oficial</span>
                             </div>
                             <span id="sampleScoreBadge" class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-bold">
-                                Testing Score: 96 / 100
+                                Testing Score: 100 / 100
                             </span>
                         </div>
 
                         <div class="bg-[#f5f5f7] px-5 py-3 border-b border-neutral-200 flex flex-wrap items-center justify-between gap-2">
                             <span class="text-xs font-medium text-neutral-600">Inspeccionar reporte de equipo:</span>
                             <select id="reportSampleSelect" class="text-xs font-semibold bg-white border border-neutral-300 rounded-xl px-3 py-1.5 text-[#1d1d1f] focus:outline-none">
-                                <option value="ip15pro-blue">iPhone 15 Pro Blue Titanium (128GB) - 100% Salud (No Face ID)</option>
-                                <option value="ip12pro-gold">iPhone 12 Pro Gold (128GB) - 95% Salud</option>
                                 <option value="ip14pro-black-box">iPhone 14 Pro Space Black En Caja (128GB) - 100% Salud</option>
                                 <option value="ip14pro-purple">iPhone 14 Pro Deep Purple (128GB) - 100% Salud</option>
+                                <option value="ip14plus-128">iPhone 14 Plus (128GB) - Con Face ID</option>
                                 <option value="ip13pro-graphite">iPhone 13 Pro Graphite (128GB) - 100% Salud (No Face ID)</option>
+                                <option value="ip12promax-graphite">iPhone 12 Pro Max Graphite (128GB) - No Face ID</option>
+                                <option value="ip12pro-gold">iPhone 12 Pro Gold (128GB) - Con Face ID</option>
+                                <option value="ip12pro-blue">iPhone 12 Pro Pacific Blue (128GB) - No Face ID</option>
                             </select>
                         </div>
 
@@ -480,48 +485,9 @@
         var WHATSAPP_NUMBER = "50495248442";
 
         // =========================================================================
-        // CATÁLOGO REFURBISHED CERTIFICADO (FOTOS CONFIGURADAS PARA GITHUB)
+        // CATÁLOGO REFURBISHED CERTIFICADO (EQUIPOS DISPONIBLES)
         // =========================================================================
         var PRODUCTS = [
-            {
-                id: "ip15pro-blue",
-                title: "iPhone 15 Pro Blue Titanium • 128GB • 100% Batería",
-                category: "Refurbished Certificado",
-                conditionBadge: "Refurbished Certificado • 100% Batería",
-                price: 14000,
-                image: "IMG_0009.jpeg",
-                report3u: "",
-                faceId: false,
-                faceIdText: "No Face ID",
-                networkBadge: "✓ Desbloqueado, libre de redes",
-                hardwareBadge: "✓ Pantalla con True Tone y Batería Apple",
-                glassBadge: "✓ Incluye vidrio hidrogel mate antiespías gratis",
-                extraBadge: "",
-                modelLabel: "iPhone 15 Pro",
-                gradientClass: "from-slate-700 to-slate-900",
-                stickerLabel: "INVERSIONES PEREZ",
-                description: "Equipo Refurbished Certificado en impecable estado estético, 100% salud de batería, libre de fábrica para todas las operadoras y verificado en 3uTools. Nota: No Face ID."
-            },
-            {
-                id: "ip12pro-gold",
-                title: "iPhone 12 Pro Gold • 128GB • 95% Batería",
-                category: "Refurbished Certificado",
-                conditionBadge: "Refurbished Certificado • 95% Batería",
-                price: 7000,
-                image: "IMG_0017.jpeg",
-                report3u: "",
-                faceId: true,
-                faceIdText: "✓ Sí Face ID",
-                networkBadge: "✓ Desbloqueado, libre de redes",
-                hardwareBadge: "✓ Pantalla con True Tone y Batería Apple",
-                glassBadge: "✓ Incluye vidrio hidrogel mate antiespías gratis",
-                extraBadge: "",
-                modelLabel: "iPhone 12 Pro Gold",
-                gradientClass: "from-amber-200 via-amber-300 to-yellow-500",
-                isLightBody: true,
-                stickerLabel: "iP Phone",
-                description: "iPhone 12 Pro acabado Gold de 128GB Refurbished Certificado con 95% de batería, Face ID funcionando al 100%, libre de redes y auditado con 3uTools."
-            },
             {
                 id: "ip14pro-black-box",
                 title: "iPhone 14 Pro Space Black • 128GB • 100% Batería",
@@ -578,16 +544,136 @@
                 gradientClass: "from-zinc-600 via-neutral-700 to-zinc-900",
                 stickerLabel: "iP Phone",
                 description: "iPhone 13 Pro Graphite 128GB (MLTP3LL/A) Refurbished Certificado Factory Unlocked con 100% salud de batería. Nota: No Face ID, resto de funciones al 100%."
+            },
+            {
+                id: "ip14plus-128",
+                title: "Apple iPhone 14 Plus • 128GB",
+                category: "Refurbished Certificado",
+                conditionBadge: "Refurbished Certificado • Pantalla 6.7\"",
+                price: 8300,
+                image: "",
+                report3u: "",
+                faceId: true,
+                faceIdText: "✓ Sí Face ID",
+                networkBadge: "✓ Desbloqueado, libre de redes",
+                hardwareBadge: "✓ Pantalla con True Tone y Batería Apple",
+                glassBadge: "✓ Incluye vidrio hidrogel mate antiespías gratis",
+                extraBadge: "Gran Batería 6.7\"",
+                modelLabel: "iPhone 14 Plus",
+                gradientClass: "from-slate-800 via-neutral-900 to-black",
+                stickerLabel: "iP Phone",
+                description: "Apple iPhone 14 Plus 128GB Refurbished Certificado con pantalla Super Retina XDR de 6.7 pulgadas, Face ID activo, libre de redes y auditado con 3uTools."
+            },
+            {
+                id: "ip12promax-graphite",
+                title: "Apple iPhone 12 Pro Max Graphite • 128GB",
+                category: "Refurbished Certificado",
+                conditionBadge: "Refurbished Certificado • Pantalla 6.7\"",
+                price: 7000,
+                image: "",
+                report3u: "",
+                faceId: false,
+                faceIdText: "No Face ID",
+                networkBadge: "✓ Desbloqueado, libre de redes",
+                hardwareBadge: "✓ Pantalla con True Tone y Batería Apple",
+                glassBadge: "✓ Incluye vidrio hidrogel mate antiespías gratis",
+                extraBadge: "Precio Especial",
+                modelLabel: "iPhone 12 Pro Max",
+                gradientClass: "from-zinc-700 via-neutral-800 to-zinc-950",
+                stickerLabel: "iP Phone",
+                description: "Apple iPhone 12 Pro Max Graphite 128GB Refurbished Certificado Factory Unlocked con pantalla de 6.7 pulgadas y triple cámara Pro. Nota: No Face ID, resto operativo al 100%."
+            },
+            {
+                id: "ip12pro-gold",
+                title: "Apple iPhone 12 Pro Gold • 128GB",
+                category: "Refurbished Certificado",
+                conditionBadge: "Refurbished Certificado • Acabado Gold",
+                price: 6970,
+                image: "",
+                report3u: "",
+                faceId: true,
+                faceIdText: "✓ Sí Face ID",
+                networkBadge: "✓ Desbloqueado, libre de redes",
+                hardwareBadge: "✓ Pantalla con True Tone y Batería Apple",
+                glassBadge: "✓ Incluye vidrio hidrogel mate antiespías gratis",
+                extraBadge: "Edición Gold",
+                modelLabel: "iPhone 12 Pro Gold",
+                gradientClass: "from-amber-200 via-amber-300 to-yellow-500",
+                isLightBody: true,
+                stickerLabel: "iP Phone",
+                description: "Apple iPhone 12 Pro Gold 128GB Refurbished Certificado con Face ID funcional, triple cámara Pro, desbloqueado para todas las redes y verificado con 3uTools."
+            },
+            {
+                id: "ip12pro-blue",
+                title: "Apple iPhone 12 Pro Pacific Blue • 128GB",
+                category: "Refurbished Certificado",
+                conditionBadge: "Refurbished Certificado • Pacific Blue",
+                price: 6640,
+                image: "",
+                report3u: "",
+                faceId: false,
+                faceIdText: "No Face ID",
+                networkBadge: "✓ Desbloqueado, libre de redes",
+                hardwareBadge: "✓ Pantalla con True Tone y Batería Apple",
+                glassBadge: "✓ Incluye vidrio hidrogel mate antiespías gratis",
+                extraBadge: "Precio Especial",
+                modelLabel: "iPhone 12 Pro Blue",
+                gradientClass: "from-sky-800 via-slate-800 to-cyan-950",
+                stickerLabel: "iP Phone",
+                description: "Apple iPhone 12 Pro Pacific Blue 128GB Refurbished Certificado Factory Unlocked. Nota: No Face ID, desbloqueo por código y resto de funciones al 100%."
             }
         ];
 
         // =========================================================================
-        // EQUIPOS VENDIDOS (HISTORIAL DE VENTAS - LISTO PARA AGREGAR FOTOS LUEGO)
+        // EQUIPOS VENDIDOS (HISTORIAL DE VENTAS)
         // =========================================================================
         var SOLD_PRODUCTS = [
             {
+                id: "sold-pixel9proxl",
+                title: "✅GOOGLE PIXEL 9 PRO XL🔥256GB✅16GB RAM🔥",
+                brand: "google",
+                modelLabel: "Pixel 9 Pro XL",
+                colorName: "256GB • 16GB RAM",
+                capacity: "256GB",
+                battery: "16GB RAM",
+                cameras: 3,
+                gradientClass: "from-zinc-800 via-neutral-900 to-black",
+                isLightBody: false,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: ""
+            },
+            {
+                id: "sold-ip15pro-blue",
+                title: "iPhone 15 Pro Blue Titanium • 128GB • 100% Batería",
+                brand: "apple",
+                modelLabel: "iPhone 15 Pro",
+                colorName: "Blue Titanium",
+                capacity: "128GB",
+                battery: "100%",
+                cameras: 3,
+                gradientClass: "from-slate-700 to-slate-900",
+                isLightBody: false,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: "IMG_0009.jpeg"
+            },
+            {
+                id: "sold-ip12pro-gold",
+                title: "iPhone 12 Pro Gold • 128GB • 95% Batería",
+                brand: "apple",
+                modelLabel: "iPhone 12 Pro",
+                colorName: "Gold",
+                capacity: "128GB",
+                battery: "95%",
+                cameras: 3,
+                gradientClass: "from-amber-200 via-amber-300 to-yellow-500",
+                isLightBody: true,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: "IMG_0017.jpeg"
+            },
+            {
                 id: "sold-ip12pro-graphite",
                 title: "IPHONE 12 PRO ✅ 128GB ✅ 94% 🔋 LIBERADO",
+                brand: "apple",
                 modelLabel: "iPhone 12 Pro",
                 colorName: "Grafito",
                 capacity: "128GB",
@@ -601,6 +687,7 @@
             {
                 id: "sold-ip11pro-green-64",
                 title: "IPHONE 11 PRO ✅ 64GB ✅ 100% 🔋 LIBERADO",
+                brand: "apple",
                 modelLabel: "iPhone 11 Pro",
                 colorName: "Verde Medianoche",
                 capacity: "64GB",
@@ -614,6 +701,7 @@
             {
                 id: "sold-ip12-black-80",
                 title: "IPHONE 12 ✅ 64GB ✅ 80% 🔋 LIBERADO",
+                brand: "apple",
                 modelLabel: "iPhone 12",
                 colorName: "Negro",
                 capacity: "64GB",
@@ -627,6 +715,7 @@
             {
                 id: "sold-ip11pro-green-256",
                 title: "IPHONE 11 PRO ✅ 256GB ✅ 100% 🔋 LIBERADO",
+                brand: "apple",
                 modelLabel: "iPhone 11 Pro",
                 colorName: "Verde Medianoche",
                 capacity: "256GB",
@@ -640,6 +729,7 @@
             {
                 id: "sold-ip11pro-silver-256",
                 title: "IPHONE 11 PRO ✅ 256GB ✅ 100% 🔋 LIBERADO",
+                brand: "apple",
                 modelLabel: "iPhone 11 Pro",
                 colorName: "Plata",
                 capacity: "256GB",
@@ -653,6 +743,7 @@
             {
                 id: "sold-ip12-black-89",
                 title: "IPHONE 12 ✅ 64GB ✅ 89% 🔋 LIBERADO",
+                brand: "apple",
                 modelLabel: "iPhone 12",
                 colorName: "Negro",
                 capacity: "64GB",
@@ -681,30 +772,8 @@
             }
         };
 
-        // Fichas técnicas verificadas 3uTools por equipo
+        // Fichas técnicas verificadas 3uTools por equipo activo
         var SAMPLE_REPORTS = {
-            "ip15pro-blue": {
-                score: "96 / 100",
-                rows: [
-                    { item: "Modelo y Color", serial: "iPhone 15 Pro • Blue Titanium (128GB)", status: "Normal" },
-                    { item: "Pantalla True Tone", serial: "Pantalla con True Tone y Batería Apple", status: "Normal" },
-                    { item: "Salud de Batería", serial: "100% Capacidad Máxima Real", status: "Normal" },
-                    { item: "Cámaras Pro", serial: "Triple Cámara Operativa al 100%", status: "Normal" },
-                    { item: "Face ID & TrueDepth", serial: "No Face ID (Desbloqueo por código)", status: "Aviso" },
-                    { item: "Red / Liberación", serial: "✓ Desbloqueado, libre de redes", status: "Normal" }
-                ]
-            },
-            "ip12pro-gold": {
-                score: "100 / 100",
-                rows: [
-                    { item: "Modelo y Color", serial: "iPhone 12 Pro • Gold (128GB)", status: "Normal" },
-                    { item: "Pantalla True Tone", serial: "Pantalla con True Tone y Batería Apple", status: "Normal" },
-                    { item: "Salud de Batería", serial: "95% Capacidad Máxima Original", status: "Normal" },
-                    { item: "Cámaras Pro", serial: "Triple Cámara Operativa al 100%", status: "Normal" },
-                    { item: "Face ID & TrueDepth", serial: "✓ Sí Face ID (100% Funcional)", status: "Normal" },
-                    { item: "Red / Liberación", serial: "✓ Desbloqueado, libre de redes", status: "Normal" }
-                ]
-            },
             "ip14pro-black-box": {
                 score: "100 / 100",
                 rows: [
@@ -734,6 +803,46 @@
                     { item: "Pantalla True Tone", serial: "Pantalla con True Tone y Batería Apple", status: "Normal" },
                     { item: "Salud de Batería", serial: "100% Capacidad • Batería Nueva", status: "Normal" },
                     { item: "Cámaras Pro", serial: "Triple Cámara Operativa al 100%", status: "Normal" },
+                    { item: "Face ID & TrueDepth", serial: "No Face ID (Desbloqueo por código)", status: "Aviso" },
+                    { item: "Red / Liberación", serial: "Factory Unlocked • Libre de redes", status: "Normal" }
+                ]
+            },
+            "ip14plus-128": {
+                score: "98 / 100",
+                rows: [
+                    { item: "Modelo y Capacidad", serial: "Apple iPhone 14 Plus • 128GB", status: "Normal" },
+                    { item: "Pantalla True Tone", serial: "Pantalla con True Tone y Batería Apple", status: "Normal" },
+                    { item: "Cámaras Duales", serial: "Sistema Dual 12MP Operativo al 100%", status: "Normal" },
+                    { item: "Face ID & TrueDepth", serial: "✓ Sí Face ID (100% Funcional)", status: "Normal" },
+                    { item: "Red / Liberación", serial: "✓ Desbloqueado, libre de redes", status: "Normal" }
+                ]
+            },
+            "ip12promax-graphite": {
+                score: "95 / 100",
+                rows: [
+                    { item: "Modelo y Color", serial: "Apple iPhone 12 Pro Max • Graphite (128GB)", status: "Normal" },
+                    { item: "Pantalla True Tone", serial: "Pantalla con True Tone y Batería Apple", status: "Normal" },
+                    { item: "Cámaras Pro", serial: "Triple Cámara + LiDAR Operativos al 100%", status: "Normal" },
+                    { item: "Face ID & TrueDepth", serial: "No Face ID (Desbloqueo por código)", status: "Aviso" },
+                    { item: "Red / Liberación", serial: "Factory Unlocked • Libre de redes", status: "Normal" }
+                ]
+            },
+            "ip12pro-gold": {
+                score: "98 / 100",
+                rows: [
+                    { item: "Modelo y Color", serial: "Apple iPhone 12 Pro • Gold (128GB)", status: "Normal" },
+                    { item: "Pantalla True Tone", serial: "Pantalla con True Tone y Batería Apple", status: "Normal" },
+                    { item: "Cámaras Pro", serial: "Triple Cámara + LiDAR Operativos al 100%", status: "Normal" },
+                    { item: "Face ID & TrueDepth", serial: "✓ Sí Face ID (100% Funcional)", status: "Normal" },
+                    { item: "Red / Liberación", serial: "✓ Desbloqueado, libre de redes", status: "Normal" }
+                ]
+            },
+            "ip12pro-blue": {
+                score: "95 / 100",
+                rows: [
+                    { item: "Modelo y Color", serial: "Apple iPhone 12 Pro • Pacific Blue (128GB)", status: "Normal" },
+                    { item: "Pantalla True Tone", serial: "Pantalla con True Tone y Batería Apple", status: "Normal" },
+                    { item: "Cámaras Pro", serial: "Triple Cámara + LiDAR Operativos al 100%", status: "Normal" },
                     { item: "Face ID & TrueDepth", serial: "No Face ID (Desbloqueo por código)", status: "Aviso" },
                     { item: "Red / Liberación", serial: "Factory Unlocked • Libre de redes", status: "Normal" }
                 ]
@@ -792,7 +901,7 @@
         function buildProductVisualHTML(product) {
             var textColor = product.isLightBody ? "text-neutral-800" : "text-white";
             var subTextColor = product.isLightBody ? "text-neutral-700" : "text-white/80";
-            var borderBody = product.id === "ip12pro-gold" ? "border-amber-500/80" : "border-white/40";
+            var borderBody = "border-white/40";
             var grad = product.gradientClass || "from-slate-700 to-slate-900";
 
             var camDots =
@@ -898,6 +1007,56 @@
             var grid = document.getElementById("productsGrid");
             var emptyState = document.getElementById("emptyCatalogState");
             if (!grid) return;
+
+            if (activeFilter === "Vendidos") {
+                if (emptyState) emptyState.classList.add("hidden");
+                var qSold = searchQuery.toLowerCase().trim();
+                var filteredSold = SOLD_PRODUCTS.filter(function(s) {
+                    return !qSold ||
+                        s.title.toLowerCase().indexOf(qSold) !== -1 ||
+                        s.modelLabel.toLowerCase().indexOf(qSold) !== -1 ||
+                        s.colorName.toLowerCase().indexOf(qSold) !== -1;
+                });
+
+                if (filteredSold.length === 0) {
+                    grid.innerHTML = "";
+                    if (emptyState) emptyState.classList.remove("hidden");
+                    return;
+                }
+
+                grid.innerHTML = filteredSold.map(function(item) {
+                    var hasPhotoFile = Boolean(item.image && item.image.trim() !== "");
+                    var visualHTML = hasPhotoFile
+                        ? '<div class="relative w-full h-full">' +
+                            '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.title) + '" class="w-full h-full object-cover object-center" onerror="this.style.display=\'none\'; this.nextElementSibling.classList.remove(\'hidden\');">' +
+                            '<div class="hidden w-full h-full">' + buildSoldVisualHTML(item) + '</div>' +
+                          '</div>'
+                        : buildSoldVisualHTML(item);
+
+                    return '<article class="bg-white rounded-3xl border border-neutral-200/90 shadow-sm overflow-hidden flex flex-col">' +
+                        '<div class="relative w-full h-64 bg-[#f2f2f5] overflow-hidden">' +
+                            visualHTML +
+                            '<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 border border-neutral-200 text-[#1d1d1f] text-[10px] font-bold shadow-sm">' +
+                                escapeHtml(item.colorName) + ' • ' + escapeHtml(item.capacity) +
+                            '</span>' +
+                        '</div>' +
+                        '<div class="p-5 flex-1 flex flex-col items-center justify-between text-center gap-3.5">' +
+                            '<div>' +
+                                '<h3 class="text-sm sm:text-base font-extrabold text-[#1d1d1f] leading-snug tracking-tight">' +
+                                    escapeHtml(item.title) +
+                                '</h3>' +
+                                '<p class="text-[11px] text-neutral-500 mt-1">' +
+                                    'Equipo auditado • Entregado a cliente' +
+                                '</p>' +
+                            '</div>' +
+                            '<span class="inline-flex items-center justify-center px-5 py-1.5 rounded-full bg-[#22c55e] text-white text-xs font-extrabold tracking-wider uppercase shadow-sm">' +
+                                'VENDIDO' +
+                            '</span>' +
+                        '</div>' +
+                    '</article>';
+                }).join("");
+                return;
+            }
 
             var filtered = PRODUCTS.filter(function(p) {
                 var matchesCat = true;
@@ -1020,12 +1179,34 @@
             });
         }
 
-        // Visual SVG limpio para tarjetas de Equipos Vendidos (2 o 3 cámaras)
+        // Visual SVG limpio para tarjetas de Equipos Vendidos (Apple y Google Pixel)
         function buildSoldVisualHTML(item) {
             var textColor = item.isLightBody ? "text-neutral-800" : "text-white";
             var subTextColor = item.isLightBody ? "text-neutral-700" : "text-white/80";
-            var borderBody = item.isLightBody ? "border-neutral-400/80" : "border-white/35";
+            var borderBody = item.id === "sold-ip12pro-gold"
+                ? "border-amber-500/80"
+                : (item.isLightBody ? "border-neutral-400/80" : "border-white/35");
             var grad = item.gradientClass || "from-zinc-800 to-neutral-950";
+
+            if (item.brand === "google") {
+                return '<div class="relative w-full h-full bg-gradient-to-b from-neutral-100 to-neutral-200/90 flex items-center justify-center p-3">' +
+                    '<div class="w-28 h-48 rounded-[22px] bg-gradient-to-br ' + grad + ' border-2 ' + borderBody + ' shadow-md flex flex-col items-center justify-between p-2.5 ' + textColor + '">' +
+                        '<div class="w-full h-7 rounded-xl bg-neutral-900 border border-neutral-500/60 px-2 flex items-center justify-around shadow-inner mt-1">' +
+                            '<span class="w-3 h-3 rounded-full bg-black border border-neutral-400"></span>' +
+                            '<span class="w-3 h-3 rounded-full bg-black border border-neutral-400"></span>' +
+                            '<span class="w-3 h-3 rounded-full bg-black border border-neutral-400"></span>' +
+                        '</div>' +
+                        '<div class="text-center">' +
+                            '<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/15 border border-white/25 text-xs font-black mb-1">G</span>' +
+                            '<span class="block text-[9px] font-extrabold tracking-wide ' + subTextColor + '">' + escapeHtml(item.modelLabel) + '</span>' +
+                            '<span class="block text-[8px] font-semibold opacity-75">' + escapeHtml(item.colorName) + '</span>' +
+                        '</div>' +
+                        '<div class="px-2 py-0.5 rounded-lg bg-neutral-950/90 border border-amber-400/80 shadow-sm">' +
+                            '<span class="block text-[7.5px] font-black text-white tracking-wider">INVERSIONES PEREZ</span>' +
+                        '</div>' +
+                    '</div>' +
+                '</div>';
+            }
 
             var camModule = item.cameras === 2
                 ? '<div class="w-10 h-12 rounded-xl bg-black/35 border border-white/25 p-1.5 flex flex-col justify-between items-center">' +
@@ -1083,7 +1264,7 @@
                                 escapeHtml(item.title) +
                             '</h3>' +
                             '<p class="text-[11px] text-neutral-500 mt-1">' +
-                                'Verificado con 3uTools • Entregado a cliente' +
+                                'Equipo auditado • Entregado a cliente' +
                             '</p>' +
                         '</div>' +
                         '<span class="inline-flex items-center justify-center px-5 py-1.5 rounded-full bg-[#22c55e] text-white text-xs font-extrabold tracking-wider uppercase shadow-sm">' +
@@ -1175,7 +1356,7 @@
 
         // Sección de muestra 3uTools
         function renderSampleReport(modelKey) {
-            var data = SAMPLE_REPORTS[modelKey] || SAMPLE_REPORTS["ip15pro-blue"];
+            var data = SAMPLE_REPORTS[modelKey] || SAMPLE_REPORTS["ip14pro-black-box"];
             var badge = document.getElementById("sampleScoreBadge");
             var body = document.getElementById("reportTableBody");
             if (badge) badge.textContent = "Testing Score: " + data.score;
@@ -1295,7 +1476,7 @@
             renderBankAccountsUI();
             renderCatalog();
             renderSoldProducts();
-            renderSampleReport("ip15pro-blue");
+            renderSampleReport("ip14pro-black-box");
             updateCartUI();
 
             document.querySelectorAll('input[name="shippingZoneRadio"]').forEach(function(radio) {
